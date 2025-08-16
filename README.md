@@ -19,8 +19,8 @@ Understand the role of VPNs in protecting privacy and ensuring secure communicat
 7. Researched VPN encryption and privacy features.  
 
 ## 📷 Screenshots
-- `before_vpn.png` – Original IP (India)  
-- `after_vpn.png` – VPN Active (Amsterdam, Netherlands)  
+![Before VPN](./screenshots/before_vpn.png)  
+![After VPN](./screenshots/after_vpn.png)  
 
 ## 🔒 VPN Benefits
 - Hides real IP and location.  
